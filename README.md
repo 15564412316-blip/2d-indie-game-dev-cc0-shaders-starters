@@ -56,7 +56,13 @@ Live browser sandbox at [SpriteDash Templates & Starter Kits](https://spritedash
 
 ---
 
-## 4. Quick Godot 4 Drop-In Snippet
+## 4. Guides & Tool Comparisons
+
+- **[Agent Sprite Forge vs Browser 2D Sprite Workbenches (2026)](./guides/agent-sprite-forge-vs-browser-workbenches-2026.md)** — Verified side-by-side comparison of local CLI agent skills (`0x0funky/agent-sprite-forge`, MIT, v1.1.3) vs zero-setup browser workbenches (`SpriteDash`, `PixelLab`, `AutoSprite`), plus a 4-step hybrid workflow for adding frame-synced SFX, 48 VFX, and 12 Godot 4 `.gdshader` shaders to locally generated sprites.
+
+---
+
+## 5. Quick Godot 4 Drop-In Snippet
 
 ```gdscript
 # Works with any SpriteDash CC0 pack extracted into res://<pack-slug>/
